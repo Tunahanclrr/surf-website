@@ -21,8 +21,8 @@ const socials = [
 
 const contactInfo = [
   { icon: <FaMapMarkerAlt />, label: 'Adres', value: 'Mudanya, Bursa / Türkiye' },
-  { icon: <FaPhone />, label: 'Telefon', value: '+90 555 123 45 67' },
-  { icon: <FaEnvelope />, label: 'E-posta', value: 'info@mudanyasurfhouse.com' },
+  { icon: <FaPhone />, label: 'Telefon', value: '+90 530 208 38 81' },
+  { icon: <FaEnvelope />, label: 'E-posta', value: 'info@mudanya_surf_house.com' },
 ];
 
 export default function Contact() {
